@@ -22,7 +22,7 @@ As it leverages the Verify library, when run in an interactive environment it ca
   <ItemGroup>
     <Using Include="VerifyTests" />
     <PackageReference Include="System.CommandLine" Version="3.0.1" />
-    <PackageReference Include="Verify" Version="33.9.2" />
+    <PackageReference Include="Verify" Version="33.9.4" />
   </ItemGroup>
   <ItemGroup>
     <None Include="../README.md" Pack="true" PackagePath="\" />
